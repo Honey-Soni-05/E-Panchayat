@@ -1,0 +1,709 @@
+{
+ "queries": 26,
+ "chunks": 79,
+ "summary": {
+  "lexical": {
+   "P@3": 0.41,
+   "P@5": 0.308,
+   "R@5": 0.865,
+   "MRR": 0.84,
+   "R_all": 0.865,
+   "returned": 4.62
+  },
+  "semantic": {
+   "P@3": 0.526,
+   "P@5": 0.338,
+   "R@5": 0.904,
+   "MRR": 0.923,
+   "R_all": 0.904,
+   "returned": 3.62
+  },
+  "semantic+graph": {
+   "P@3": 0.526,
+   "P@5": 0.338,
+   "R@5": 0.904,
+   "MRR": 0.929,
+   "R_all": 0.949,
+   "returned": 4.58
+  }
+ },
+ "unauthorised_retrievals": 0,
+ "per_query": {
+  "the lane to the temple is dark after sunset": {
+   "lexical": [
+    0.667,
+    0.8,
+    0.667,
+    1.0,
+    0.667,
+    5.0
+   ],
+   "semantic": [
+    1.0,
+    1.0,
+    0.833,
+    1.0,
+    0.833,
+    5.0
+   ],
+   "semantic+graph": [
+    1.0,
+    1.0,
+    0.833,
+    1.0,
+    1.0,
+    7.0
+   ]
+  },
+  "which development works are waiting for money": {
+   "lexical": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    5.0
+   ],
+   "semantic": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    5.0
+   ],
+   "semantic+graph": [
+    0.0,
+    0.0,
+    0.0,
+    0.167,
+    1.0,
+    8.0
+   ]
+  },
+  "what help is available for a widow": {
+   "lexical": [
+    0.333,
+    0.4,
+    0.667,
+    1.0,
+    0.667,
+    5.0
+   ],
+   "semantic": [
+    0.667,
+    0.4,
+    0.667,
+    1.0,
+    0.667,
+    3.0
+   ],
+   "semantic+graph": [
+    0.667,
+    0.4,
+    0.667,
+    1.0,
+    0.667,
+    3.0
+   ]
+  },
+  "housing assistance for scheduled caste families": {
+   "lexical": [
+    0.667,
+    0.6,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    1.0,
+    0.6,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic+graph": [
+    1.0,
+    0.6,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ]
+  },
+  "pension for the elderly": {
+   "lexical": [
+    0.333,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic+graph": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ]
+  },
+  "cashless treatment in hospital": {
+   "lexical": [
+    0.667,
+    0.4,
+    1.0,
+    0.5,
+    1.0,
+    3.0
+   ],
+   "semantic": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "semantic+graph": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ]
+  },
+  "our settlement has no drinking water taps": {
+   "lexical": [
+    0.333,
+    0.4,
+    0.667,
+    1.0,
+    0.667,
+    5.0
+   ],
+   "semantic": [
+    1.0,
+    0.6,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic+graph": [
+    1.0,
+    0.6,
+    1.0,
+    1.0,
+    1.0,
+    6.0
+   ]
+  },
+  "rubbish is piling up in the ward": {
+   "lexical": [
+    0.333,
+    0.4,
+    0.5,
+    1.0,
+    0.5,
+    5.0
+   ],
+   "semantic": [
+    1.0,
+    0.8,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic+graph": [
+    1.0,
+    0.8,
+    1.0,
+    1.0,
+    1.0,
+    6.0
+   ]
+  },
+  "what was decided at the gram sabha": {
+   "lexical": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic+graph": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    10.0
+   ]
+  },
+  "where do the children go to school": {
+   "lexical": [
+    0.333,
+    0.2,
+    1.0,
+    0.5,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "semantic+graph": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ]
+  },
+  "cooking gas connection for poor households": {
+   "lexical": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic+graph": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ]
+  },
+  "insurance if the crop fails": {
+   "lexical": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "semantic+graph": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "solar pump for irrigation": {
+   "lexical": [
+    0.333,
+    0.2,
+    1.0,
+    0.5,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    3.0
+   ],
+   "semantic+graph": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    4.0
+   ]
+  },
+  "money for a girl child": {
+   "lexical": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    4.0
+   ],
+   "semantic+graph": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    4.0
+   ]
+  },
+  "help to build a household toilet": {
+   "lexical": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic+graph": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    6.0
+   ]
+  },
+  "how large is Wagholi": {
+   "lexical": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "semantic": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "semantic+graph": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "the road broke up after the rain": {
+   "lexical": [
+    0.333,
+    0.2,
+    1.0,
+    0.333,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "semantic+graph": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    3.0
+   ]
+  },
+  "the health centre has run out of medicine": {
+   "lexical": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic+graph": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    6.0
+   ]
+  },
+  "concrete road work in ward 3": {
+   "lexical": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic+graph": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    7.0
+   ]
+  },
+  "scholarship for students": {
+   "lexical": [
+    0.667,
+    0.6,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    1.0,
+    0.6,
+    1.0,
+    1.0,
+    1.0,
+    3.0
+   ],
+   "semantic+graph": [
+    1.0,
+    0.6,
+    1.0,
+    1.0,
+    1.0,
+    3.0
+   ]
+  },
+  "guaranteed work for wages": {
+   "lexical": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "semantic+graph": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ]
+  },
+  "payment during pregnancy": {
+   "lexical": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "semantic": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "semantic+graph": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "centre that looks after small children": {
+   "lexical": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "semantic+graph": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ]
+  },
+  "digital service centre at the panchayat": {
+   "lexical": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic+graph": [
+    0.333,
+    0.2,
+    1.0,
+    1.0,
+    1.0,
+    8.0
+   ]
+  },
+  "water tank for the colony": {
+   "lexical": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic+graph": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    7.0
+   ]
+  },
+  "income support for farmers": {
+   "lexical": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "semantic+graph": [
+    0.667,
+    0.4,
+    1.0,
+    1.0,
+    1.0,
+    5.0
+   ]
+  }
+ }
+}

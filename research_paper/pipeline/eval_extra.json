@@ -1,0 +1,180 @@
+{
+ "routing": {
+  "n": 71,
+  "correct": 52,
+  "incorrect": 19,
+  "accuracy": 0.7324
+ },
+ "access_control": {
+  "Citizen": {
+   "queries": 26,
+   "chunks_returned": 106,
+   "within_scope": 106,
+   "outside_scope": 0
+  },
+  "Panchayat officer (own village)": {
+   "queries": 26,
+   "chunks_returned": 119,
+   "within_scope": 119,
+   "outside_scope": 0
+  },
+  "Officer, neighbouring village": {
+   "queries": 26,
+   "chunks_returned": 47,
+   "within_scope": 47,
+   "outside_scope": 0
+  },
+  "Block administrator": {
+   "queries": 26,
+   "chunks_returned": 123,
+   "within_scope": 123,
+   "outside_scope": 0
+  }
+ },
+ "latency_ms": {
+  "Eligibility adjudication (per pair)": [
+   0.035,
+   0.006
+  ],
+  "Complaint classification": [
+   0.016,
+   0.004
+  ],
+  "Semantic ranking over 79 chunks": [
+   13.93,
+   3.789
+  ],
+  "Ranking with graph expansion": [
+   11.516,
+   1.474
+  ]
+ },
+ "progress": [
+  {
+   "project": "20 Streetlights \u2014 Market Road to Vitthal Temple",
+   "stage": "in_progress",
+   "physical": 70,
+   "financial": 80,
+   "variance": 10,
+   "approved": 350000.0,
+   "spent": 280000.0,
+   "units": "14/20"
+  },
+  {
+   "project": "3 Public Water Tap Stands \u2014 Shinde Vasti",
+   "stage": "budget_requested",
+   "physical": 0,
+   "financial": 0,
+   "variance": 0,
+   "approved": 0.0,
+   "spent": 0.0,
+   "units": "0/3"
+  },
+  {
+   "project": "Gram Panchayat Digital Center Setup",
+   "stage": "completed",
+   "physical": 100,
+   "financial": 99,
+   "variance": -1,
+   "approved": 350000.0,
+   "spent": 345000.0,
+   "units": null
+  },
+  {
+   "project": "Primary School Boundary Wall & Smart Classroom",
+   "stage": "in_progress",
+   "physical": 90,
+   "financial": 97,
+   "variance": 7,
+   "approved": 600000.0,
+   "spent": 580000.0,
+   "units": null
+  },
+  {
+   "project": "Village Concrete Road Construction",
+   "stage": "in_progress",
+   "physical": 68,
+   "financial": 72,
+   "variance": 4,
+   "approved": 1000000.0,
+   "spent": 720000.0,
+   "units": null
+  },
+  {
+   "project": "Water Tank and Pipeline Installation",
+   "stage": "in_progress",
+   "physical": 45,
+   "financial": 63,
+   "variance": 18,
+   "approved": 1500000.0,
+   "spent": 950000.0,
+   "units": null
+  }
+ ],
+ "case_study": {
+  "project_id": "proj_demo_streetlights",
+  "name": "20 Streetlights \u2014 Market Road to Vitthal Temple",
+  "stage": "in_progress",
+  "ward": 2,
+  "units_planned": 20,
+  "units_done": 14,
+  "unit_label": "streetlights",
+  "asset_type": "streetlight",
+  "funding_source": "cfc",
+  "linked_grievances": 5,
+  "distinct_residents": 3,
+  "requested_quantity": [
+   20,
+   20
+  ],
+  "priority": [
+   "High"
+  ],
+  "entries": [
+   {
+    "kind": "estimate",
+    "amount": 400000.0,
+    "date": "2026-07-16",
+    "source": null
+   },
+   {
+    "kind": "requested",
+    "amount": 400000.0,
+    "date": "2026-08-06",
+    "source": "cfc"
+   },
+   {
+    "kind": "approved",
+    "amount": 350000.0,
+    "date": "2026-08-25",
+    "source": "cfc"
+   },
+   {
+    "kind": "received",
+    "amount": 350000.0,
+    "date": "2026-09-05",
+    "source": "cfc"
+   },
+   {
+    "kind": "spent",
+    "amount": 160000.0,
+    "date": "2026-09-18",
+    "source": "cfc"
+   },
+   {
+    "kind": "spent",
+    "amount": 120000.0,
+    "date": "2026-09-28",
+    "source": "cfc"
+   }
+  ],
+  "physical_percent": 70,
+  "money": {
+   "estimate": 0.0,
+   "requested": 400000.0,
+   "approved": 350000.0,
+   "received": 350000.0,
+   "spent": 280000.0
+  }
+ }
+}

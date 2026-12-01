@@ -1,0 +1,187 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+@theme {
+  --color-govblue-50: #f0f5fa;
+  --color-govblue-100: #dce7f3;
+  --color-govblue-200: #bbd0e8;
+  --color-govblue-300: #88acd6;
+  --color-govblue-400: #4e80bc;
+  --color-govblue-500: #33629e;
+  --color-govblue-600: #254b7f;
+  --color-govblue-700: #1f3d67;
+  --color-govblue-800: #1a3254;
+  --color-govblue-900: #0f223a;
+  --color-govblue-950: #0a1424;
+
+  --color-govsaffron: #ff9933;
+  --color-govgreen: #138808;
+  --color-govnavy: #000080;
+}
+
+body {
+  background-color: #f0f4f8;
+  color: #1e293b;
+  font-family: 'Inter', 'Outfit', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Government Specific Styling utilities */
+.gov-tricolor-strip {
+  background: linear-gradient(to right, #ff9933 0%, #ff9933 33.3%, #ffffff 33.3%, #ffffff 66.6%, #138808 66.6%, #138808 100%);
+  height: 4px;
+}
+
+/* Backdrop behind a modal dialog: dims the page and blurs it slightly.
+   Overlays use this rather than bg-slate-900/NN, because the theme overrides
+   further down turn every bg-slate-900 variant into an opaque white card. */
+.dialog-backdrop {
+  background-color: rgba(15, 23, 42, 0.5);
+  backdrop-filter: blur(2px);
+}
+
+/* A backdrop-filter makes an element the containing block of its fixed
+   descendants, and the proposal form opens inside the complaint dialog's
+   overlay. The outer overlay drops its blur so the inner one still spans the
+   screen; the inner one blurs everything behind it, the outer dialog included. */
+.dialog-backdrop:has(.dialog-backdrop) {
+  backdrop-filter: none;
+}
+
+/* Custom Scrollbar for light theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Leaflet Map overrides for light theme */
+.leaflet-container {
+  background: #f8fafc !important;
+  border-radius: 0.75rem;
+  border: 1px solid #cbd5e1;
+  font-family: inherit;
+}
+
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background: #ffffff !important;
+  color: #1e293b !important;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.leaflet-popup-close-button {
+  color: #64748b !important;
+}
+
+/* Remove default layout wrapper styles from Vite */
+#root {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 100vh;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+  border: none !important;
+  display: block !important;
+}
+
+/* -------------------------------------------------------------
+   SMART THEME OVERRIDES: Pushes dark-classes to Light Gov Theme
+   ------------------------------------------------------------- */
+
+/* Containers & Cards */
+.glass-panel, 
+.glass-card, 
+.bg-slate-900, 
+.bg-slate-900\/30,
+.bg-slate-900\/40,
+.bg-slate-900\/50, 
+.bg-slate-900\/60,
+.bg-slate-900\/80,
+.bg-slate-900\/90, 
+.bg-slate-950,
+.bg-slate-850 {
+  background-color: #ffffff !important;
+  background-image: none !important;
+  backdrop-filter: none !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03) !important;
+}
+
+/* Global Border Colors overrides */
+.border-slate-800, 
+.border-slate-850, 
+.border-slate-900 {
+  border-color: #e2e8f0 !important;
+}
+
+/* Text Colors overrides to ensure high contrast legibility */
+.text-slate-100, 
+.text-slate-200, 
+.text-slate-300, 
+.text-slate-350 {
+  color: #1e293b !important;
+}
+
+.text-slate-400, 
+.text-slate-500 {
+  color: #57657a !important;
+}
+
+/* Form inputs & controls styles */
+input, 
+select, 
+textarea {
+  background-color: #ffffff !important;
+  color: #1e293b !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+input:focus, 
+select:focus, 
+textarea:focus {
+  border-color: #000080 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 1px #000080 !important;
+}
+
+/* Tables headers reset */
+thead tr {
+  background-color: #f8fafc !important;
+  border-bottom: 2px solid #cbd5e1 !important;
+}
+
+thead th {
+  color: #475569 !important;
+  font-weight: 700 !important;
+}
+
+tbody tr {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #f1f5f9 !important;
+}
+
+tbody tr:hover {
+  background-color: #f8fafc !important;
+}
+
+/* Selection list background highlight */
+.bg-indigo-600\/10 {
+  background-color: #f0f4f9 !important;
+  border-left: 4px solid #000080 !important;
+}
