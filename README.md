@@ -311,10 +311,10 @@ This is the step that goes wrong, so do it deliberately.
 
 | Service | Setting | Value |
 |---|---|---|
-| `epanchayat-web` | `VITE_API_URL` | `https://epanchayat-api.onrender.com/api/v1` |
-| `epanchayat-api` | `CORS_ORIGINS` | `https://epanchayat-web.onrender.com` |
+| `epanchayat-web` | `VITE_API_URL` | `https://<your-api-service>.onrender.com/api/v1` |
+| `epanchayat-api` | `CORS_ORIGINS` | `https://<your-web-service>.onrender.com` |
 
-Use your own URLs, exactly as Render shows them — scheme and host, no trailing
+Replace the `<...>` placeholders with your own URLs, exactly as Render shows them — scheme and host, no trailing
 slash. Then redeploy both.
 
 `VITE_API_URL` is read at build time and compiled into the JavaScript, so
@@ -330,7 +330,7 @@ because the browser blocked the request before it was ever sent.
 Supabase pausing and Render sleeping. Add one repository secret:
 
 **Settings → Secrets and variables → Actions → New repository secret**
-Name `API_URL`, value `https://epanchayat-api.onrender.com`
+Name `API_URL`, value `https://<your-api-service>.onrender.com` (your API's Render URL)
 
 Run it once by hand from the Actions tab to confirm it works.
 
