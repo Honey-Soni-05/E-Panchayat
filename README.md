@@ -602,18 +602,3 @@ At village scale it does not work — "a 52-year-old female agricultural laboure
 in ward 3" identifies one person in a population of a few hundred, so stripping
 the name leaves the record re-identifiable from the quasi-identifiers around it.
 De-identification is a defence at district scale and an illusion at this one.
-
-### What still reaches Google, honestly
-
-- **The text of non-personal questions.** An officer asking "which ward has the
-  worst water complaints" sends that sentence.
-- **Grievance descriptions**, which are free text. A resident who writes a
-  neighbour's name into a complaint puts that name in the index. Structured
-  fields are controlled; prose is not.
-- **Uploaded Gram Sabha minutes and Government Resolutions**, whose text is sent
-  for extraction. Gram Sabha proceedings are public records by law, and a GR is
-  a published government document, so neither is private — but minutes naming a
-  resident who spoke would carry that name.
-
-None of these is solved by the boundary above, and a deployment holding real
-resident data should say so plainly rather than claim more than it does.
